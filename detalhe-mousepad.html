@@ -80,11 +80,11 @@
             <a href="register.html" class="btn btn-outline-light btn-sm text-nowrap">
               <i class="bi bi-person-plus"></i> Cadastro
             </a>
-            <a href="login.html" class="btn btn-outline-light btn-sm text-nowrap">
-              <i class="bi bi-box-arrow-in-right"></i> Login
-            </a>
             <a href="acesso.html" class="btn btn-outline-light btn-sm text-nowrap">
               <i class="bi bi-person-lock"></i> Acesso Restrito
+            </a>
+            <a href="login.html" class="btn btn-outline-light btn-sm text-nowrap">
+              <i class="bi bi-box-arrow-in-right"></i> Login
             </a>
             <a href="cart.html" class="btn btn-action btn-sm text-nowrap position-relative">
               <i class="bi bi-cart3"></i> Carrinho
@@ -100,7 +100,7 @@
     <nav aria-label="breadcrumb" class="mb-3">
       <ol class="breadcrumb small">
         <li class="breadcrumb-item"><a href="index.html" class="text-danger text-decoration-none">Início</a></li>
-        <li class="breadcrumb-item active text-secondary" aria-current="page">Teclado Gamer Mecânico (Oferta)</li>
+        <li class="breadcrumb-item active text-secondary" aria-current="page">Mousepad Gamer</li>
       </ol>
     </nav>
 
@@ -108,21 +108,21 @@
       <div class="row g-4 align-items-center">
         <div class="col-12 col-md-5 col-lg-4 text-center">
           <div class="zoom-container">
-            <img src="imagens/Teclado.png" onerror="this.src='https://placehold.co/300x360/121620/ff0055?text=Teclado+Gamer'" alt="Teclado Gamer Mecânico (Oferta)" loading="lazy">
+            <img src="imagens/mousepad-removebg-preview.png" onerror="this.src='https://placehold.co/300x360/121620/ff0055?text=Mousepad'" alt="Mousepad Gamer" loading="lazy">
           </div>
         </div>
 
         <div class="col-12 col-md-7 col-lg-8">
           <span class="badge bg-danger mb-2 px-3 py-2">Promoção</span>
-          <h1 class="fw-bold mb-2 text-white">Teclado Gamer Mecânico (Oferta)</h1>
-          <p class="text-secondary small mb-3">Marca: Wooting | Categoria: Periféricos</p>
-          
-          <p class="lh-base text-light mb-4">Este teclado mecânico gamer de alto desempenho oferece resposta ultrarrápida, construção compacta e iluminação RGB personalizável, ideal para elevar suas jogadas competitivas com máximo conforto e precisão.</p>
+          <h1 class="fw-bold mb-2 text-white">Mousepad Gamer</h1>
+          <p class="text-secondary small mb-3">Marca: Logitech | Categoria: Periféricos</p>
+
+          <p class="lh-base text-light mb-4">Este mousepad gamer de alto desempenho oferece superfície antiderrapante, construção durável e design moderno, ideal para elevar suas jogadas competitivas com máximo conforto e precisão.</p>
 
           <div class="mb-4">
-            <span class="fs-5 text-secondary text-decoration-line-through me-2">R$ R$ 2.099,00</span>
-            <span class="fs-2 fw-bold text-success">R$ 1.826,00</span>
-            <span class="badge bg-success ms-2">35% OFF</span>
+            <span class="fs-5 text-secondary text-decoration-line-through me-2">R$ 70,00</span>
+            <span class="fs-2 fw-bold text-success">R$ 59,90</span>
+            <span class="badge bg-success ms-2">14% OFF</span>
           </div>
 
           <div class="mb-4">
@@ -130,8 +130,7 @@
             <div class="d-flex gap-2 flex-wrap">
               <input type="radio" class="btn-check" name="productOption" id="preto" value="Preto" checked>
               <label class="btn btn-outline-secondary" for="preto"><i class="bi bi-circle-fill"></i> Preto</label>
-              <input type="radio" class="btn-check" name="productOption" id="branco" value="Branco">
-              <label class="btn btn-outline-secondary" for="branco"><i class="bi bi-circle"></i> Branco</label>
+            
             </div>
           </div>
 
@@ -190,7 +189,7 @@
     function addDetailToCart(goToCart) {
       const selectedOpt = document.querySelector('input[name="productOption"]:checked');
       const optLabel = selectedOpt ? selectedOpt.value : '';
-      const fullName = optLabel ? `Teclado Gamer Mecânico (Oferta) (${optLabel})` : `Teclado Gamer Mecânico (Oferta)`;
+      const fullName = optLabel ? `Mousepad Gamer(${optLabel})` : `Mousepad Gamer`;
       const itemId = `11-${optLabel}`;
 
       let cart = getCart();
@@ -201,9 +200,9 @@
         cart.push({
           id: itemId,
           name: fullName,
-          price: 700.90,
+          price: 59.90,
           category: 'Periférico',
-          image: 'https://http2.mlstatic.com/D_Q_NP_2X_660385-MLB117250273565_092026-P.webp',
+          image: 'https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/t/g/tgt-k50m-grb012.jpg',
           qty: 1
         });
       }

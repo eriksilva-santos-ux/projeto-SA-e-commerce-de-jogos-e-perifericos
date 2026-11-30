@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vortex - Grand Theft Auto VI</title>
+  <title>Vortex - Teclado Gamer Mecânico (Oferta)</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <style>
@@ -80,11 +80,11 @@
             <a href="register.html" class="btn btn-outline-light btn-sm text-nowrap">
               <i class="bi bi-person-plus"></i> Cadastro
             </a>
-            <a href="login.html" class="btn btn-outline-light btn-sm text-nowrap">
-              <i class="bi bi-box-arrow-in-right"></i> Login
-            </a>
             <a href="acesso.html" class="btn btn-outline-light btn-sm text-nowrap">
               <i class="bi bi-person-lock"></i> Acesso Restrito
+            </a>
+            <a href="login.html" class="btn btn-outline-light btn-sm text-nowrap">
+              <i class="bi bi-box-arrow-in-right"></i> Login
             </a>
             <a href="cart.html" class="btn btn-action btn-sm text-nowrap position-relative">
               <i class="bi bi-cart3"></i> Carrinho
@@ -100,7 +100,7 @@
     <nav aria-label="breadcrumb" class="mb-3">
       <ol class="breadcrumb small">
         <li class="breadcrumb-item"><a href="index.html" class="text-danger text-decoration-none">Início</a></li>
-        <li class="breadcrumb-item active text-secondary" aria-current="page">Grand Theft Auto VI</li>
+        <li class="breadcrumb-item active text-secondary" aria-current="page">Teclado Gamer Mecânico (Oferta)</li>
       </ol>
     </nav>
 
@@ -108,32 +108,30 @@
       <div class="row g-4 align-items-center">
         <div class="col-12 col-md-5 col-lg-4 text-center">
           <div class="zoom-container">
-            <img src="imagens/GTA_VI_cover.jpg" onerror="this.src='https://placehold.co/300x360/121620/ff0055?text=GTA+VI'" alt="Grand Theft Auto VI" loading="lazy">
+            <img src="imagens/Teclado.png" onerror="this.src='https://placehold.co/300x360/121620/ff0055?text=Teclado+Gamer'" alt="Teclado Gamer Mecânico (Oferta)" loading="lazy">
           </div>
         </div>
 
         <div class="col-12 col-md-7 col-lg-8">
-          <span class="badge bg-danger mb-2 px-3 py-2">Venda</span>
-          <h1 class="fw-bold mb-2 text-white">Grand Theft Auto VI</h1>
-          <p class="text-secondary small mb-3">Desenvolvedora: Rockstar Games | Categoria: Jogos</p>
+          <span class="badge bg-danger mb-2 px-3 py-2">Promoção</span>
+          <h1 class="fw-bold mb-2 text-white">Teclado Gamer Mecânico (Oferta)</h1>
+          <p class="text-secondary small mb-3">Marca: Wooting | Categoria: Periféricos</p>
           
-          <p class="lh-base text-light mb-4">Grand Theft Auto VI leva você para o estado de Leonida, lar das ruas em neon de Vice City, na maior e mais imersiva evolução da franquia até hoje.</p>
+          <p class="lh-base text-light mb-4">Este teclado mecânico gamer de alto desempenho oferece resposta ultrarrápida, construção compacta e iluminação RGB personalizável, ideal para elevar suas jogadas competitivas com máximo conforto e precisão.</p>
 
           <div class="mb-4">
-            <span class="fs-5 text-secondary text-decoration-line-through me-2">R$ 399,90</span>
-            <span class="fs-2 fw-bold text-success">R$ 349,90</span>
-            <span class="badge bg-success ms-2">12% OFF</span>
+            <span class="fs-5 text-secondary text-decoration-line-through me-2">R$ R$ 2.099,00</span>
+            <span class="fs-2 fw-bold text-success">R$ 1.826,00</span>
+            <span class="badge bg-success ms-2">35% OFF</span>
           </div>
 
           <div class="mb-4">
-            <label class="form-label fw-semibold text-white">Selecione a Plataforma:</label>
+            <label class="form-label fw-semibold text-white">Selecione a Cor:</label>
             <div class="d-flex gap-2 flex-wrap">
-              <input type="radio" class="btn-check" name="productOption" id="ps5" value="PS5" checked>
-              <label class="btn btn-outline-secondary" for="ps5"><i class="bi bi-playstation"></i> PS5</label>
-              <input type="radio" class="btn-check" name="productOption" id="xbox" value="Xbox Series X/S">
-              <label class="btn btn-outline-secondary" for="xbox"><i class="bi bi-xbox"></i> Xbox Series X/S</label>
-              <input type="radio" class="btn-check" name="productOption" id="pc" value="PC">
-              <label class="btn btn-outline-secondary" for="pc"><i class="bi bi-pc-display"></i> PC</label>
+              <input type="radio" class="btn-check" name="productOption" id="preto" value="Preto" checked>
+              <label class="btn btn-outline-secondary" for="preto"><i class="bi bi-circle-fill"></i> Preto</label>
+              <input type="radio" class="btn-check" name="productOption" id="branco" value="Branco">
+              <label class="btn btn-outline-secondary" for="branco"><i class="bi bi-circle"></i> Branco</label>
             </div>
           </div>
 
@@ -192,8 +190,8 @@
     function addDetailToCart(goToCart) {
       const selectedOpt = document.querySelector('input[name="productOption"]:checked');
       const optLabel = selectedOpt ? selectedOpt.value : '';
-      const fullName = optLabel ? `Grand Theft Auto VI (${optLabel})` : `Grand Theft Auto VI`;
-      const itemId = `1-${optLabel}`;
+      const fullName = optLabel ? `Teclado Gamer Mecânico (Oferta) (${optLabel})` : `Teclado Gamer Mecânico (Oferta)`;
+      const itemId = `11-${optLabel}`;
 
       let cart = getCart();
       const existingIndex = cart.findIndex(item => item.id === itemId);
@@ -203,9 +201,9 @@
         cart.push({
           id: itemId,
           name: fullName,
-          price: 349.90,
-          category: 'Jogo',
-          image: 'imagens/GTA_VI_cover.jpg',
+          price: 700.90,
+          category: 'Periférico',
+          image: 'https://http2.mlstatic.com/D_Q_NP_2X_660385-MLB117250273565_092026-P.webp',
           qty: 1
         });
       }
